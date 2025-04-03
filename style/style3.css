@@ -1,0 +1,77 @@
+/* @keyframes scroll{
+    0% {
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(cal(-250px * 7));
+    }
+   }
+  .sliderr{
+    height:100px;
+    margin: auto;
+
+    
+    overflow: hidden;
+    position: relative;
+    width: auto;
+  }
+  .sliderr .slide-trackk{
+    animation: scroll 40s linear infinite;
+    display: flex;
+    width: calc(250px * 14);
+
+  }
+  .sliderr .slidee{
+    height: 100px;
+    width: 250px;
+  }  */
+  
+
+
+   /* .logo-slider-image {
+    width: 100px;
+    height: 100px;
+    animation: scroll 20s linear infinite !important;
+  }
+  
+  .slide-trackk {
+    width: 100%;
+    display: flex;
+    gap: 3em;
+    overflow: hidden;
+  }
+  
+  .sliderr {
+    margin-top: 70px;
+    background-color: whitesmoke;
+    padding: 8em 2em;
+  }
+  
+  @keyframes scroll {
+    0% {transform: translateX(0);}
+    100% {transform: translatex(-1000%)}
+  } */
+
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+  }
+
+  body {
+    background: #black
+  }
+  .logos {
+    overflow: hidden;
+    padding: 60px 0;
+    background: #black;
+  }
+  .logos-slide {
+    white-space: nowrap;
+  }
+
+  .logos-slide img {
+    height: 50px;
+
+  }
